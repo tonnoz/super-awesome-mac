@@ -62,7 +62,10 @@ Wanna support this curation? Feel free to <a href='https://ko-fi.com/B0B41QQ7L' 
 - [OBS](https://obsproject.com/download) for screen recording / streaming
 - [Screen Studio](https://www.screen.studio/) Paid alternative to OBS for fancy looking screen recordings
 - [BlackHole](https://existential.audio/blackhole/) to record audio coming from the mac, see [tutorial](https://www.youtube.com/watch?v=n-ECXna1hiY)
-- [LadioCast](https://apps.apple.com/nl/app/ladiocast/id411213048) Free audio mixer/router: send several inputs to several outputs (pairs well with BlackHole)
+- [LadioCast](https://apps.apple.com/nl/app/ladiocast/id411213048) Free audio mixer
+- [AudioSmith](https://actnow.dev/audiosmith) Free and open-source local text-to-speech, voice cloning, audiobook, and transcription studio for Apple Silicon ([GitHub](https://github.com/hehehai/AudioSmith))
+- [VoxtMini](https://actnow.dev/voxtmini) Free and open-source local voice dictation, translation, and rewrite in any Mac app ([GitHub](https://github.com/hehehai/VoxtMini))
+- [Auralink](https://actnow.dev/auralink) Free and open-source macOS voice input, translation, and rewrite using your own API keys ([GitHub](https://github.com/hehehai/Auralink))/router: send several inputs to several outputs (pairs well with BlackHole)
 - [EqMac](https://eqmac.app/) for audio equalizing
 - [Giphy](https://apps.apple.com/us/app/giphy-capture-the-gif-maker/id668208984?mt=12) Quick GIF screen record
 - [NoTunes](https://github.com/tombonez/noTunes) Block Itunes / Apple Music once and for all

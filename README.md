@@ -87,6 +87,7 @@ Wanna support this curation? Feel free to <a href='https://ko-fi.com/B0B41QQ7L' 
 - [Tinkertool](https://www.bresink.com/osx/TinkerTool.html) hidden features/configuration toggle
 
 ### Desktop management apps
+- [Cockpit](https://yorben.me/cockpit/) Free daily dashboard: your calendar, the mail that needs a reply, Notion tasks and music in one window, around a 24-hour day dial. Also for Windows. `brew install --cask Yvsleyen00941/tap/cockpit`
 - [AltTab](https://alt-tab-macos.netlify.app/) Cmd+Tab, supercharged `brew install --cask alt-tab`
 - [Raycast](https://raycast.com) Spotlight on steroids
 - [Rectangle](https://rectangleapp.com/) Window management done properly

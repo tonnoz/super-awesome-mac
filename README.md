@@ -59,6 +59,7 @@ Wanna support this curation? Feel free to <a href='https://ko-fi.com/B0B41QQ7L' 
 ### Audio/Video tools
 - [Kap](https://github.com/wulkano/Kap) Screen recording tool (use it for quick gif making usually)
 - [Shottr](https://shottr.cc/) for screenshots (amazing and free)
+- [SnapApp](https://snapapp.im/) free native Mac snipping tool for screenshots, arrows, text, highlights, and copy-paste (optional one-time Pro adds blur, solid redaction, numbered steps, and offline OCR; `brew install --cask founden-bot/tap/snapapp`)
 - [OBS](https://obsproject.com/download) for screen recording / streaming
 - [Screen Studio](https://www.screen.studio/) Paid alternative to OBS for fancy looking screen recordings
 - [BlackHole](https://existential.audio/blackhole/) to record audio coming from the mac, see [tutorial](https://www.youtube.com/watch?v=n-ECXna1hiY)

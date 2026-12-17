@@ -55,6 +55,7 @@ Wanna support this curation? Feel free to <a href='https://ko-fi.com/B0B41QQ7L' 
 
 ### Monitoring
 - [Stats](https://github.com/exelban/stats) Monitor all your hardware from the Menu bar
+- [Atlas Care Core](https://github.com/AI-Labz-AI/atlas-care-core) free, open-source, read-only terminal tool that explains CPU, memory pressure, swap and storage when your Mac feels slow `brew install ai-labz-ai/tap/atlas-care`
 
 ### Audio/Video tools
 - [Kap](https://github.com/wulkano/Kap) Screen recording tool (use it for quick gif making usually)

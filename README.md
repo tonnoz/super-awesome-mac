@@ -45,6 +45,7 @@ Wanna support this curation? Feel free to <a href='https://ko-fi.com/B0B41QQ7L' 
 - [z](https://github.com/rupa/z) jump around most used folders! `brew install z`
 
 ### Utils
+- [DrawMini](https://drawmini.com) Free browser drawing app with the Windows 11 Paint layout, no account, local autosave, PNG export
 - [Cheatsheet](https://www.mediaatelier.com/CheatSheet/) Show keyboard shortcuts on every app
 - [Amphetamine](https://apps.apple.com/us/app/amphetamine/id937984704) Prevent Mac from sleeping
 - [Notunes](https://github.com/tombonez/noTunes) Avoid auto-launching Itunes

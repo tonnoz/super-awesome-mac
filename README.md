@@ -66,6 +66,7 @@ Wanna support this curation? Feel free to <a href='https://ko-fi.com/B0B41QQ7L' 
 - [EqMac](https://eqmac.app/) for audio equalizing
 - [Giphy](https://apps.apple.com/us/app/giphy-capture-the-gif-maker/id668208984?mt=12) Quick GIF screen record
 - [NoTunes](https://github.com/tombonez/noTunes) Block Itunes / Apple Music once and for all
+- [Chroma Audio](https://github.com/haidood/homebrew-chroma-audio) Homebrew Cask tap for native Universal macOS AUv2 and VST3 audio mixing plugins with 5 permanently free effects (`brew tap haidood/chroma-audio`)
 
 ### Note taking
 - [Bear](https://apps.apple.com/it/app/bear-markdown-notes/id1091189122?l=en&mt=12) Notes as Markdown

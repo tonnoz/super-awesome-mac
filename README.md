@@ -113,6 +113,7 @@ Wanna support this curation? Feel free to <a href='https://ko-fi.com/B0B41QQ7L' 
 - [npm-check](https://www.npmjs.com/package/npm-check)
 - [firebasetools](https://firebase.google.com/docs/cli#install-cli-mac-linux)
 - [Node Desktop Manager](https://720kb.github.io/ndm/) UI for NPM
+- [Alook](https://alook.ai) Open-source macOS team & community chat workspace ($0/human seat) with optional local Claude Code, Codex, and OpenCode agent collaboration
 
 ### Favorite VSCODE Extensions
 - Auto Import

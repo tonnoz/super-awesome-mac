@@ -30,6 +30,7 @@ Wanna support this curation? Feel free to <a href='https://ko-fi.com/B0B41QQ7L' 
 ### Memory/Files/App cleanup
 - [Pearcleaner](https://github.com/alienator88/Pearcleaner) free mac app cleaner inspired by Freemacsoft's AppCleaner
 - [Mole](https://github.com/tw93/Mole) Best terminal Free tool to reclaim space from your mac
+- [Papack](https://github.com/SSStingg/Papack) Free open-source (GPL-3.0) app to move Mac apps and their data to an external drive and clean junk, caches and orphan leftovers in one click, with dedicated WeChat / QQ cleanup. 14 languages, [website](https://papack.31tu.com)
 
 ### Terminal / Terminal tools
 - [Brew](https://brew.sh/) Package manager for Mac
